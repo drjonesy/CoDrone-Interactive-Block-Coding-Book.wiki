@@ -3,7 +3,7 @@
 
 [Approved Drones](/drjonesy/CoDrone-Interactive-Block-Coding-Book/wiki/Approved-Drones)
 
-[Required App](#)
+[Required App](/drjonesy/CoDrone-Interactive-Block-Coding-Book/wiki/Required-App)
 
 # Setup
 [Installing Google Chrome Browser](#)
