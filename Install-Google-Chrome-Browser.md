@@ -4,10 +4,16 @@
 
 [Chromebook Users](#chromebook)	|	[Windows Users](#windows)	|	[Apple/Mac Users](#mac)	
 
+
 <p>To be honest you won't need much help, but if you are worried at all please continue with this walkthrough. Also be aware that I have separated the help by Operating Systems.</p>
 
 <h2 id="chromebook">Chromebook Users</h2>
+
 <p>If you have a chromebook you already have Google Chrome installed by default.</p>
+
+[Chromebook Users](#chromebook)	|	[Windows Users](#windows)	|	[Apple/Mac Users](#mac)
+
+
 
 <h2 id="windows">Windows Users</h2>
 <p>Open a browser like Edge, Internet Explorer, Firefox, etc...</p>
@@ -51,6 +57,9 @@
 <blockquote>
 	NOTE: Go back into your downloads directory and delete the <strong>ChromeSetup.exe</strong> file.
 </blockquote>
+
+[Chromebook Users](#chromebook)	|	[Windows Users](#windows)	|	[Apple/Mac Users](#mac)
+
 
 <h2 id="mac">Apple/Mac Users</h2>
 
