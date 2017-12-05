@@ -18,4 +18,4 @@
 
 <h3>Preview of the Application</h3>
 
-<img src="images/01_Tools/03_Software/SnapAppPreview.png" />
+<img src="images/01_Tools/03_Software/SnapAppPreview.jpg" />
