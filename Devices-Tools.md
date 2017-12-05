@@ -9,4 +9,9 @@ You will need to have desktop computer. Currently snap for RoboLink doesn't work
 <img src="images/01_Tools/01_Devices/icon-windows-10.jpg" />
 
 * Apple Macintosh Computer with Mac OSX installed. 
+
+<img src="images/01_Tools/01_Devices/icon-mac.jpg" />
+
 * Google Chromebook
+
+<img src="images/01_Tools/01_Devices/icon-chromebook.jpg" />
