@@ -32,6 +32,21 @@ Chromebook Users	|	Windows Users	|	Apple/Mac Users
 
 5. A popup will display the <strong>Google Chrome Terms of Service</strong>. Click the button <strong>ACCEPT AND INSTALL</strong>. 
 
+<img src="images/02_Setup/01_Installing_Chrome_Browser/google-button-accept-windows.jpg" />
+
+6. Once your file is downloaded, open your File Explorer and select your Downloads Directory. 
+
+<img src="images/02_Setup/01_Installing_Chrome_Browser/downloads-folder-windows.jpg" />
+
+7. The file you are looking for should be named something like: <strong>ChromeSetup.exe</strong>
+
+8. Double-click the <strong>ChromeSetup.exe</strong> file to install.
+
+9. You may get a popup windows like the image below. Just click the <strong>Yes</strong> button to continue.
+
+<img src="images/02_Setup/01_Installing_Chrome_Browser/google-chrome-install-win-confirm.jpg.jpg" />
+
+10. Once the installation is done continue to the next step.
 
 
 <h2 id="mac">Apple/Mac Users</h2>
