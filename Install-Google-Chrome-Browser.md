@@ -2,7 +2,7 @@
 
 <h1>Read me if you have never installed an application before!</h1>
 
-Chromebook Users	|	Windows Users	|	Apple/Mac Users	
+[Chromebook Users](#chromebook)	|	[Windows Users](#windows)	|	[Apple/Mac Users](#mac)	
 
 <p>To be honest you won't need much help, but if you are worried at all please continue with this walkthrough. Also be aware that I have separated the help by Operating Systems.</p>
 
