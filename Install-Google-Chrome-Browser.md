@@ -48,6 +48,9 @@ Chromebook Users	|	Windows Users	|	Apple/Mac Users
 
 10. Once the installation is done continue to the next step.
 
+<blockquote>
+	NOTE: Go back into your downloads directory and delete the <strong>ChromeSetup.exe</strong> file.
+</blockquote>
 
 <h2 id="mac">Apple/Mac Users</h2>
 
