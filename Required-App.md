@@ -9,9 +9,9 @@
 <p><strong>Are you familiar with Block Coding?</strong></p>
 <p>If you are unsure of what block coding is, maybe you've heard of app like Scratch, Snap, or Tynker.</p>
 
-<img src="images/01_Tools/03_Software/logo-scratch.png" />
-<img src="images/01_Tools/03_Software/logo-snap.png" />
-<img src="images/01_Tools/03_Software/logo-tynker.png" />
+<img src="images/01_Tools/03_Software/logo-scratch.jpg" />
+<img src="images/01_Tools/03_Software/logo-snap.jpg" />
+<img src="images/01_Tools/03_Software/logo-tynker.jpg" />
 
 <p>This application is using a custom set of commands we will refer to as a library for the Snap Application.</p>
 
