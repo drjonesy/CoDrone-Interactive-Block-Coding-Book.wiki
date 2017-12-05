@@ -44,7 +44,7 @@ Chromebook Users	|	Windows Users	|	Apple/Mac Users
 
 9. You may get a popup windows like the image below. Just click the <strong>Yes</strong> button to continue.
 
-<img src="images/02_Setup/01_Installing_Chrome_Browser/google-chrome-install-win-confirm.jpg.jpg" />
+<img src="images/02_Setup/01_Installing_Chrome_Browser/google-chrome-install-win-confirm.jpg" />
 
 10. Once the installation is done continue to the next step.
 
