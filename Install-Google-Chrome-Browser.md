@@ -77,9 +77,7 @@ Chromebook Users	|	Windows Users	|	Apple/Mac Users
 
 11. Congradulations! The Google Chrome Browser is installed.
 
-<blockquote>
-	NOTE: If not done automatically, you will want to eject the <strong>google chrome disk</strong> and trash the <strong>googlechrome.dmg</strong> file
-	
-	<img src="images/02_Setup/01_Installing_Chrome_Browser/mac-google-chrome-mount-disk.png" />
-</blockquote>
+<blockquote>NOTE: If not done automatically, you will want to eject the <strong>google chrome disk</strong> and trash the <strong>googlechrome.dmg</strong> file</blockquote>
+<img src="images/02_Setup/01_Installing_Chrome_Browser/mac-google-chrome-mount-disk.png" />
+
 
