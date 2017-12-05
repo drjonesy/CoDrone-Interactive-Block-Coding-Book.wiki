@@ -4,7 +4,7 @@ You will need to have desktop computer. Currently snap for RoboLink doesn't work
 
 * Windows (version 10 recommended) but will work with Windows 7, 8.1, and 10
 
-<img src="images/01_Tools/01_Devices/icon-windows-7.jpg" />
+<img src="images/01_Tools/01_Devices/icon-windows-7-v2.jpg" />
 <img src="images/01_Tools/01_Devices/icon-windows-8-1.jpg" />
 <img src="images/01_Tools/01_Devices/icon-windows-10.jpg" />
 
