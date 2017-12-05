@@ -20,9 +20,15 @@ Chromebook Users	|	Windows Users	|	Apple/Mac Users
 
 2. In the search field, type <strong>download chrome browser</strong>
 
+<img src="images/02_Setup/01_Installing_Chrome_Browser/google-search-field.jpg" />
+
 3. In the search results you will see a box with the chrome logo and the web address (http://www.google.com/chrome/browser/) - Click on the link. You can also type the link into your URL in the top.
 
+<img src="images/02_Setup/01_Installing_Chrome_Browser/google-download-link.jpg" />
+
 4. On the next page you will see the button <strong>DOWNLOAD CHROME</strong>. Click the button.
+
+<img src="images/02_Setup/01_Installing_Chrome_Browser/google-button-download-chrome.jpg" />
 
 5. A popup will display the <strong>Google Chrome Terms of Service</strong>. Click the button <strong>ACCEPT AND INSTALL</strong>. 
 
@@ -71,7 +77,9 @@ Chromebook Users	|	Windows Users	|	Apple/Mac Users
 
 11. Congradulations! The Google Chrome Browser is installed.
 
-12. NOTE: If not done automatically, you will want to eject the <strong>google chrome disk</strong> and trash the <strong>googlechrome.dmg</strong> file
-
-<img src="images/02_Setup/01_Installing_Chrome_Browser/mac-google-chrome-mount-disk.png" />
+<blockquote>
+	NOTE: If not done automatically, you will want to eject the <strong>google chrome disk</strong> and trash the <strong>googlechrome.dmg</strong> file
+	
+	<img src="images/02_Setup/01_Installing_Chrome_Browser/mac-google-chrome-mount-disk.png" />
+</blockquote>
 
