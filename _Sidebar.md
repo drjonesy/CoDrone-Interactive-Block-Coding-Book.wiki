@@ -1,9 +1,9 @@
 # Tools
 [Devices](/drjonesy/CoDrone-Interactive-Block-Coding-Book/wiki/Devices-Tools)
 
-[Required App](#)
+[Approved Drones](/drjonesy/CoDrone-Interactive-Block-Coding-Book/wiki/Approved-Drones)
 
-[Approved Drones](#)
+[Required App](#)
 
 # Setup
 [Installing Google Chrome Browser](#)
