@@ -1,6 +1,11 @@
 # Devices required for this course
 
-You will need to have desktop computer. Currently snap for RoboLink doesn't work on the Tablet because you must connect the BLE (Bluetooth Low Energy) device to a USB port.
+You will need to have Desktop or Laptop computer. <br>
+<em>Currently snap for RoboLink doesn't work on the Tablet because you must connect the BLE (Bluetooth Low Energy) device to a USB port.</em>
+
+<img src="images/01_Tools/01_Devices/comp-laptop.jpg" />
+<img src="images/01_Tools/01_Devices/comp-desktop.jpg" />
+<img src="images/01_Tools/01_Devices/comp-chromebook.jpg" />
 
 * Windows (version 10 recommended) but will work with Windows 7, 8.1, and 10
 
