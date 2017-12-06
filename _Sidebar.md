@@ -10,9 +10,10 @@
 
 [Installing the RoboLink Block Coding Program](/drjonesy/CoDrone-Interactive-Block-Coding-Book/wiki/Install-Robolink-App)
 
-[(Optional) Driver Install](/drjonesy/CoDrone-Interactive-Block-Coding-Book/wiki/Optional-Driver-Install)
-
 [Connecting to the Drone](/drjonesy/CoDrone-Interactive-Block-Coding-Book/wiki/Connecting-the-Drone)
+
+[  (Optional) Driver Install](/drjonesy/CoDrone-Interactive-Block-Coding-Book/wiki/Optional-Driver-Install)
+
 
 [Updating the Drone](#)
 
