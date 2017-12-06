@@ -3,7 +3,7 @@
 [Chromebook](#chromebook)	|	[Windows](#windows)	|	[Apple/Mac OSX](#mac)	
 
 
-<h1 id="chromebook">Chromebook</h1>
+<h1 id="chromebook">Chromebook (Chromium OS)</h1>
 <p>First off, if you have a chromebook your installation is the easiest.</p>
 
 1. Open the chrome browser search for the chrome web store. <br><strong>https://chrome.google.com/webstore/</strong>
