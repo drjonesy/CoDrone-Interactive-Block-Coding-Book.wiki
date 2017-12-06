@@ -6,4 +6,4 @@
 <img src="images/01_Tools/01_Devices/icon-windows-10.jpg" />
 <br>
 <img src="images/01_Tools/01_Devices/icon-mac.jpg" />
-<img src="images/01_Tools/01_Devices/icon-chromebook.jpg" />
+<img src="images/01_Tools/01_Devices/icon-linux.jpg" />
