@@ -16,7 +16,6 @@
 
 [Updating the Drone](#)
 
-[Connect to the Drone](#)
 
 # Lessons
 # Drone Repair
