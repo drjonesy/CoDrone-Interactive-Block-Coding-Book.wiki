@@ -60,7 +60,7 @@
 
 6. Drag the <strong>snap4robolink.crx</strong> file into the chrome browser extenstions window.
 
-<img src="images/02_Setup/02_Install_Robolink_App/08-drag-crx-to-extensions.jpg" />
+<img src="images/02_Setup/02_Install_Robolink_App/08-drag-crx-to-extensions-v2.jpg" />
 
 7. As your drag the file over. You will see notice that says: <strong>Drop to install</strong>. Go ahead and drop the file in the extenstions.
 
