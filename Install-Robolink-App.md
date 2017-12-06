@@ -17,7 +17,7 @@
 
 3. Your search results should show only one extenstion/app. If there are others, make sure you only add the app shown below.
 
-<img src="images/02_Setup/02_Install_Robolink_App/02-chromium-web-store-results.jpg" />
+<img src="images/02_Setup/02_Install_Robolink_App/02-chromium-web-store-results-v2.jpg" />
 
 4. Upon clicking the <strong>Add to Chrome</strong> button. A popup will appear asking if you really want to add this extenstion. Click the: <strong>Add app</strong> button.
 
