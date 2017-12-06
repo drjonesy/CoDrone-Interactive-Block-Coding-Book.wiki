@@ -8,7 +8,7 @@
 # Setup
 [Installing Google Chrome Browser](/drjonesy/CoDrone-Interactive-Block-Coding-Book/wiki/Install-Google-Chrome-Browser)
 
-[Installing the RoboLink Block Coding Program](#)
+[Installing the RoboLink Block Coding Program](/drjonesy/CoDrone-Interactive-Block-Coding-Book/wiki/Install-Robolink-App)
 
 [Optional Driver Install](#)
 
