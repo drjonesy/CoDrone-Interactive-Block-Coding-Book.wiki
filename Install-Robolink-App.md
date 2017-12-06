@@ -1,10 +1,11 @@
 <blockquote>At this point you should have google chrome installed on your operating system.</blockquote>
 
+
+<h1 id="chromebook">Chromebook (Chromium OS)</h1>
+
 [Chromebook](#chromebook)	|	[Windows/Mac/Linux](#other)	
 
 
-
-<h1 id="chromebook">Chromebook (Chromium OS)</h1>
 <img src="images/01_Tools/01_Devices/icon-chromebook.jpg" />
 <p>First off, if you have a chromebook your installation is the easiest.</p>
 
@@ -25,11 +26,10 @@
 5. If the app installed,... your screen should be similar to the image below with the button <strong>Launch App</strong>.
 
 <img src="images/02_Setup/02_Install_Robolink_App/04-chromium-web-store-robolink-installed.jpg" />
-
-[Chromebook](#chromebook)	|	[Windows/Mac/Linux](#other)		
-
-
+	
 <h1 id="other">Windows | Mac | Linux</h1>
+
+[Chromebook](#chromebook)	|	[Windows/Mac/Linux](#other)	
 
 1. Click on your operating system below to download the file <strong>snap4robolink.crx</strong>
 
