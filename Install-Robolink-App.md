@@ -29,16 +29,16 @@
 [Chromebook](#chromebook)	|	[Windows/Mac/Linux](#other)		
 
 
-<h1 id="other">All Other Operatings Systems</h1>
+<h1 id="other">Windows | Mac | Linux</h1>
 
-<p>Click on your operating system below to download the file <strong>snap4robolink.crx</strong></p>
+1. Click on your operating system below to download the file <strong>snap4robolink.crx</strong>
 
 <a href="http://robolink.com/snap4robolink/snap4robolink.crx">
 	<img src="images/01_Tools/01_Devices/icon-windows-7-v2.jpg" /></a>
 <a href="http://robolink.com/snap4robolink/snap4robolink.crx">
 	<img src="images/01_Tools/01_Devices/icon-windows-8-1.jpg" /></a>
 <a href="http://robolink.com/snap4robolink/snap4robolink.crx">
-	<img src="images/01_Tools/01_Devices/icon-windows-10.jpg" /></a>
+	<img src="images/01_Tools/01_Devices/icon-windows-10.jpg" /></a><br>
 <a href="http://robolink.com/snap4robolink/snap4robolink.crx">
 	<img src="images/01_Tools/01_Devices/icon-mac.jpg" /></a>
 <a href="http://robolink.com/snap4robolink/snap4robolink.crx">
