@@ -12,7 +12,7 @@
 
 [Optional Driver Install](/drjonesy/CoDrone-Interactive-Block-Coding-Book/wiki/Optional-Driver-Install)
 
-[Connecting to the Drone](#)
+[Connecting to the Drone](/drjonesy/CoDrone-Interactive-Block-Coding-Book/wiki/Connecting-the-Drone)
 
 [Updating the Drone](#)
 
