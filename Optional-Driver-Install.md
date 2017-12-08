@@ -52,20 +52,37 @@
 
 <img src="images/02_Setup/03_Connecting_Drone/06-download-driver-screen-mac.png" />
 
-If you see the following popup... you don't have the necessary driver installed. But don't worry we can solve this.
+1. Click the text <strong>"Download Driver"</strong> in red above the Next button.
 
+2. This will download a zip package file called: <strong>Mac_OSX_VCP_Driver.zip</strong>
 
+3. Double-click the file. This will extract the .dmg file: <strong>SiLabsUSBDriverDisk.dmg</strong>
 
-9. If your BLE board is attached to the micro-USB cable and the cable is plugged into your computer then click the <strong>Yes</strong> button. -- If it is not, then plug it in!
+4. Again, double-click the <strong>SiLabsUSBDriverDisk.dmg</strong> file. 
 
-10. The next screen looks like one of the following screens depending on your Operating System (Windows or Mac).
+5. This will open the following popup window... click the <strong>Agree</strong> button.
 
+<img src="images/02_Setup/03_Connecting_Drone/12-mac-driver-app-agree.jpg" />
 
+6. After clicking the <strong>Agree</strong> button you will be take to the <u>Introduction</u> installation page.
 
+<img src="images/02_Setup/03_Connecting_Drone/13-download-driver-mac-app-install.png" />
 
+7. Click the <strong>Continue</strong> button.
 
-11. Click the words <strong>"Download Driver"</strong> in red above the next button.
+8. Mac users! During installation you may encounter the following popup...
 
-12. This will download a zip (compressed) file for your operating system from the silabs website. 
+<img src="images/02_Setup/03_Connecting_Drone/14-mac-block-driver-install.png" />
 
-13. Once downloaded locate the zip file. Most Operatings Systems will let you just double-click the file to extract. Windows Users may want to right click and select extract to...
+9. DO NOT STOP the installation. Instead Go to your <strong>System Preferences</strong> click the <strong>Security & Privacy icon</strong>
+
+<img src="images/02_Setup/03_Connecting_Drone/15-security-privacy-icon.png" />
+
+10. In the <strong>General</strong> tab of the Security & Privacy settings, scroll-down to the <strong>Allow apps downloaded from:</strong> section.
+
+<img src="images/02_Setup/03_Connecting_Drone/16-mac-security-privacy-allow-software.png" />
+
+11. Find the <strong>Allow</strong> button concerning the <u>"Silicon Labratories Inc"</u> and click it. This will let you continue with your installation of the driver.
+
+12. Once you've completed the driver installation. Go back to number 5 on the <a href="/drjonesy/CoDrone-Interactive-Block-Coding-Book/wiki/Connecting-the-Drone">Connecting the Drone</a> page and try again.
+
