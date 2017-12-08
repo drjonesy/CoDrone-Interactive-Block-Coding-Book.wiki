@@ -44,4 +44,23 @@
 
 	* Open the Robolink Application
 
-5. 
+5. In the application your screen will look similar to the image below...
+
+<img src="images/02_Setup/04_Updating_Drone/04-SnapApp-default-screen.jpg" />
+
+6. In the top-left of the application locate the <strong>Library</strong> blocks and click on the <strong>Codrone Library</strong> block.
+
+<img src="images/02_Setup/04_Updating_Drone/05-SnapApp-click-on-Codrone-Library.jpg" />
+
+7. Below below the <strong>Codrone Library</strong> block are the blocks connected to this Library. 
+
+8. Find the light-gray block called <strong>Pair with a CoDrone</strong> and click it.
+
+<img src="images/02_Setup/04_Updating_Drone/06-SnapApp-click-block-pair-with-codrone.jpg" />
+
+9. This should display the CoDrone(s) dectected screen. Select your drone and click pair.
+
+<img src="images/02_Setup/03_Connecting_Drone/20-coDrone-found.png" />
+
+10. If everything went as planned great. 
+<br><em>If you encounterd an error and couldn't connect again, then restart your computer. This program is bit glitchy.</em>
