@@ -80,7 +80,7 @@
 
 10. In the <strong>General</strong> tab of the Security & Privacy settings, scroll-down to the <strong>Allow apps downloaded from:</strong> section.
 
-<img src="images/02_Setup/03_Connecting_Drone/16-mac-security-privacy-allow-software-v2.png" />
+<img src="images/02_Setup/03_Connecting_Drone/16-mac-security-privacy-allow-software-v3.png" />
 
 11. Find the <strong>Allow</strong> button concerning the <u>"Silicon Labratories Inc"</u> and click it. This will let you continue with your installation of the driver.
 
