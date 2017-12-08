@@ -1,16 +1,43 @@
 <h1>(Optional) Driver</h1>
-<blockquote>As the page states: this is an optional driver that may be required for Windows, Apple/Mac OSX, or Linux.</blockquote>
+<blockquote>As the page states: this is an optional driver that may be required for Windows or Apple/Mac OSX</blockquote>
 
-<h3>Go through the <u><a href="/drjonesy/CoDrone-Interactive-Block-Coding-Book/wiki/Connecting-the-Drone">Connecting to the Drone</a></u> section first.</h3>
-<p>If you can't connect to the drone return to this page and follow the directions for each OS (Operating System)</p>
+<h2>Connection NOT found</h2>
 
-<img src="images/01_Tools/01_Devices/icon-windows-7-v2.jpg" />
-<img src="images/01_Tools/01_Devices/icon-windows-8-1.jpg" />
-<img src="images/01_Tools/01_Devices/icon-windows-10.jpg" />
+<p>You are on this page because your BLE board was not found by your computer and you are seeing the following popup.</p>
 
-https://www.silabs.com/documents/public/software/CP210x_Windows_Drivers.zip
-- for most computers use the x64 file. If you are unsure, view your system info by opening the file explorer and in the top type: <u>Control Panel\System and Security\System</u> then locate <strong>System type:</strong>
+<img src="images/02_Setup/03_Connecting_Drone/04-no-board-found-screen.png" />
 
-<br>
-<img src="images/01_Tools/01_Devices/icon-mac.jpg" />
-<img src="images/01_Tools/01_Devices/icon-linux.jpg" />
+<h4>Windows Users</h4>
+
+[Windows](#windows)    |    [Apple/Mac OSX](#mac)
+
+
+<img src="images/02_Setup/03_Connecting_Drone/05-download-driver-screen-windows.png" />
+
+	
+
+
+<h4>Apple/Mac OSX Users</h4>
+
+[Windows](#windows)   |    [Apple/Mac OSX](#mac)
+
+
+<img src="images/02_Setup/03_Connecting_Drone/06-download-driver-screen-mac.png" />
+
+If you see the following popup... you don't have the necessary driver installed. But don't worry we can solve this.
+
+
+
+9. If your BLE board is attached to the micro-USB cable and the cable is plugged into your computer then click the <strong>Yes</strong> button. -- If it is not, then plug it in!
+
+10. The next screen looks like one of the following screens depending on your Operating System (Windows or Mac).
+
+
+
+
+
+11. Click the words <strong>"Download Driver"</strong> in red above the next button.
+
+12. This will download a zip (compressed) file for your operating system from the silabs website. 
+
+13. Once downloaded locate the zip file. Most Operatings Systems will let you just double-click the file to extract. Windows Users may want to right click and select extract to...
