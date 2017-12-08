@@ -11,6 +11,34 @@
 3. The application window will load and you will see a popup that offers two buttons. 
 <br> <strong>Go to Snap</strong> and <strong>Update CoDrone</strong>
 
+<img src="images/02_Setup/03_Connecting_Drone/02-screen-goTo-Update.png" />
+
 4. If this is your first time connecting a CoDrone to the Application click on the  <strong>Update CoDrone</strong> button, <em>otherwise click on <strong>Go to Snap</strong> and continue to lesson 1.</em>
 
-5. 
+<h2>If you clicked "Update CoDrone"</h2>
+
+5. The next window instructs you connect your BLE board to the micro-USB cable and then the plug the USB side into your computer. The BLE board is the tiny rectangle board that came with your drone. In the image below, it's the red outlined rectangle.
+
+<img src="images/02_Setup/03_Connecting_Drone/03-plug-in-ble-board.png" />
+
+6. After you plug in the BLE board, click the <strong>Next</strong> button.
+
+7. Now you have two possible screens. 
+	<br> 1) If the connection <u>was found</u> jump to step  /////. 
+	<br> 2) But if the connection was NOT found continue to step 8.
+
+<h4>Connection NOT found</h4>
+8. If you see the following popup... you don't have the necessary driver installed. But don't worry we can solve this.
+
+<img src="images/02_Setup/03_Connecting_Drone/04-no-board-found-screen.png" />
+
+9. If your BLE board is attached to the micro-USB cable and the cable is plugged into your computer then click the <strong>Yes</strong> button. -- If it is not, then plug it in!
+
+10. The next screen looks like one of the following screens depending on your Operating System (Windows or Mac).
+
+<img src="images/02_Setup/03_Connecting_Drone/05-download-driver-screen-windows.png" />
+<img src="images/02_Setup/03_Connecting_Drone/06-download-driver-screen-mac.png" />
+
+11. Click the words <strong>"Downlaod Driver"</strong> in red. 
+
+12. This will download a file for your operating system. 
