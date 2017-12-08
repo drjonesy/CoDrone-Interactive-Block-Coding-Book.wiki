@@ -30,7 +30,7 @@
 
 <h2>Last Setup Step: Test and Confirm Connection</h2>
 
-8. If you Robolink Application is open. Close it.
+8. If the Robolink Application is open. Close it.
 
 9. Disconnect the Battery from your drone.
 
