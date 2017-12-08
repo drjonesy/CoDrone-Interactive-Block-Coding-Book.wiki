@@ -31,7 +31,9 @@
 
 <img src="images/02_Setup/03_Connecting_Drone/11-windows-search-for-system-type.jpg" />
 
-Then look at the <strong>System type:</strong>
+<h3>
+	Then look at the <strong>System type:</strong>
+</h3>
 
 <img src="images/02_Setup/03_Connecting_Drone/09-windows-zip-system-type.jpg" />
 
