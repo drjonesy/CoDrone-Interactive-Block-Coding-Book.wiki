@@ -36,7 +36,10 @@
 
 10. The next screen looks like one of the following screens depending on your Operating System (Windows or Mac).
 
+<h4>Windows Users</h4>
 <img src="images/02_Setup/03_Connecting_Drone/05-download-driver-screen-windows.png" />
+
+<h4>Apple/Mac OSX Users</h4>
 <img src="images/02_Setup/03_Connecting_Drone/06-download-driver-screen-mac.png" />
 
 11. Click the words <strong>"Downlaod Driver"</strong> in red. 
