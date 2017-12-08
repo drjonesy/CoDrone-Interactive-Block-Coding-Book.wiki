@@ -30,13 +30,13 @@
 
 <h2>Last Setup Step: Test and Confirm Connection</h2>
 
-8. If the Robolink Application is open. Close it.
+1. If the Robolink Application is open. Close it.
 
-9. Disconnect the Battery from your drone.
+2. Disconnect the Battery from your drone.
 
-10. Unplug the USB end of the BLE board cable from the computer. Count to the number 10.
+3. Unplug the USB end of the BLE board cable from the computer. Count to the number 10.
 
-11. Ok. Let's plug everything back in.
+4. Ok. Let's plug everything back in.
 	
 	* Plug in the USB cable to the computer and make sure the BLE board is blinking red.
 
@@ -44,4 +44,4 @@
 
 	* Open the Robolink Application
 
-12. 
+5. 
