@@ -27,10 +27,11 @@
 
 <img src="images/02_Setup/03_Connecting_Drone/08-windows-zip-expanded.jpg" />
 
-5. To know if your system is <strong>_x64</strong> or <strong>_x86</strong>. In the Windows File Explorer type:<br> Control Panel\System and Security\System<br>
-Then look at the <strong>System type:</strong>
+5. To know if your system is <strong>_x64</strong> or <strong>_x86</strong>. In the Windows File Explorer type:<br> Control Panel\System and Security\System
 
 <img src="images/02_Setup/03_Connecting_Drone/11-windows-search-for-system-type.jpg" />
+
+Then look at the <strong>System type:</strong>
 
 <img src="images/02_Setup/03_Connecting_Drone/09-windows-zip-system-type.jpg" />
 
