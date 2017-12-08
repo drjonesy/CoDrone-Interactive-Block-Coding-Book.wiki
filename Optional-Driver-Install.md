@@ -8,7 +8,7 @@
 
 <p>Choose your Operating System (Windows or Mac) to learn how to install the driver needed for your BLE board to work.</p>
 
-<h3>Windows Users</h3>
+<h3 id="windows">Windows Users</h3>
 
 [Windows](#windows)    |    [Apple/Mac OSX](#mac)
 
@@ -17,7 +17,7 @@
 
 1. Click the text <strong>"Download Driver"</strong> in red above the Next button.
 
-2. This will download a zip package file called: <strong>CP210x_Windows_Drivers</strong>
+2. This will download a zip package file called: <strong>CP210x_Windows_Drivers.zip</strong>
 
 3. Once the zip file is downloaded locate it and double-click it to expand it.
 
@@ -27,20 +27,22 @@
 
 <img src="images/02_Setup/03_Connecting_Drone/08-windows-zip-expanded.jpg" />
 
-5. To know if your system is <strong>_x64</strong> or <strong>_x86</strong>. In the Windows File Explorer type: Control Panel\System and Security\System<br>
+5. To know if your system is <strong>_x64</strong> or <strong>_x86</strong>. In the Windows File Explorer type:<br> Control Panel\System and Security\System<br>
 Then look at the <strong>System type:</strong>
+
+<img src="images/02_Setup/03_Connecting_Drone/11-windows-search-for-system-type.jpg" />
 
 <img src="images/02_Setup/03_Connecting_Drone/09-windows-zip-system-type.jpg" />
 
 6. Back in the Zip package double-click on either the: <strong>CP210xVCPInstaller_x64</strong> or <strong>CP210xVCPInstaller_x86</strong> to begin installing the driver.
 
-<img src="images/02_Setup/03_Connecting_Drone/10-download-driver-windows-app.jpg" />
+<img src="images/02_Setup/03_Connecting_Drone/10-download-driver-windows-app.png" />
 
 7. The driver install window should load. Click the <strong>Next</strong> button to continue. Continue through the driver install.
 
 8. After installation go back to number 5 on the <a href="/drjonesy/CoDrone-Interactive-Block-Coding-Book/wiki/Connecting-the-Drone">Connecting the Drone</a> page and try again.
 
-<h3>Apple/Mac OSX Users</h3>
+<h3 id="mac">Apple/Mac OSX Users</h3>
 
 [Windows](#windows)   |    [Apple/Mac OSX](#mac)
 
