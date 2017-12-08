@@ -63,4 +63,6 @@
 <img src="images/02_Setup/03_Connecting_Drone/20-coDrone-found.png" />
 
 10. If everything went as planned great. 
-<br><em>If you encounterd an error and couldn't connect again, then restart your computer. This program is bit glitchy.</em>
+<blockquote>
+	<em>If you encounterd an error and couldn't connect again, then restart your computer. This program is bit glitchy.</em>
+</blockquote>
