@@ -3,7 +3,7 @@
 
 <h1 id="chromebook">Chromebook (Chromium OS)</h1>
 
-[Chromebook](#chromebook)	|	[Windows/Mac/Linux](#other)	
+[Chromebook](#chromebook)	|	[Windows/Mac](#other)	
 
 
 <img src="images/01_Tools/01_Devices/icon-chromebook.jpg" />
@@ -27,9 +27,9 @@
 
 <img src="images/02_Setup/02_Install_Robolink_App/04-chromium-web-store-robolink-installed.jpg" />
 	
-<h1 id="other">Windows | Mac | Linux</h1>
+<h1 id="other">Windows | Mac </h1>
 
-[Chromebook](#chromebook)	|	[Windows/Mac/Linux](#other)	
+[Chromebook](#chromebook)	|	[Windows/Mac](#other)	
 
 1. Click on your operating system below to download the file <strong>snap4robolink.crx</strong>
 
@@ -42,7 +42,7 @@
 <a href="http://robolink.com/snap4robolink/snap4robolink.crx">
 	<img src="images/01_Tools/01_Devices/icon-mac.jpg" /></a>
 <a href="http://robolink.com/snap4robolink/snap4robolink.crx">
-	<img src="images/01_Tools/01_Devices/icon-linux.jpg" /></a>
+	<img src="images/01_Tools/01_Devices/icon-linux-NO.jpg" /></a>
 
 2. When you attempt to download the file you might get a warning. Don't worry. It's just saying it doesn't recognize the file type. The warning will look like the image below.<br> Click the: <strong>Continue</strong> button.
 

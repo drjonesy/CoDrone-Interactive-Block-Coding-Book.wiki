@@ -7,6 +7,10 @@
 <img src="images/01_Tools/01_Devices/icon-windows-7-v2.jpg" />
 <img src="images/01_Tools/01_Devices/icon-windows-8-1.jpg" />
 <img src="images/01_Tools/01_Devices/icon-windows-10.jpg" />
+
+https://www.silabs.com/documents/public/software/CP210x_Windows_Drivers.zip
+- for most computers use the x64 file. If you are unsure, view your system info by opening the file explorer and in the top type: <u>Control Panel\System and Security\System</u> then locate <strong>System type:</strong>
+
 <br>
 <img src="images/01_Tools/01_Devices/icon-mac.jpg" />
 <img src="images/01_Tools/01_Devices/icon-linux.jpg" />
