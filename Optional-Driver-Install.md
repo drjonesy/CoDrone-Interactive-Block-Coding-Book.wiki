@@ -1,23 +1,46 @@
-<h1>(Optional) Driver</h1>
 <blockquote>As the page states: this is an optional driver that may be required for Windows or Apple/Mac OSX</blockquote>
 
 <h2>Connection NOT found</h2>
 
-<p>You are on this page because your BLE board was not found by your computer and you are seeing the following popup.</p>
+<p>You are on this page because your BLE board was not found by your computer and you are seeing the following popup...</p>
 
 <img src="images/02_Setup/03_Connecting_Drone/04-no-board-found-screen.png" />
 
-<h4>Windows Users</h4>
+<p>Choose your Operating System (Windows or Mac) to learn how to install the driver needed for your BLE board to work.</p>
+
+<h3>Windows Users</h3>
 
 [Windows](#windows)    |    [Apple/Mac OSX](#mac)
 
 
 <img src="images/02_Setup/03_Connecting_Drone/05-download-driver-screen-windows.png" />
 
-	
+1. Click the text <strong>"Download Driver"</strong> in red above the Next button.
 
+2. This will download a zip package file called: <strong>CP210x_Windows_Drivers</strong>
 
-<h4>Apple/Mac OSX Users</h4>
+3. Once the zip file is downloaded locate it and double-click it to expand it.
+
+<img src="images/02_Setup/03_Connecting_Drone/07-windows-zip-download.jpg" />
+
+4. This will show you multiple files in it. There are two files you have a choice from selecting: Select either the pink or purple file based on your system.
+
+<img src="images/02_Setup/03_Connecting_Drone/08-windows-zip-expanded.jpg" />
+
+5. To know if your system is <strong>_x64</strong> or <strong>_x86</strong>. In the Windows File Explorer type: Control Panel\System and Security\System<br>
+Then look at the <strong>System type:</strong>
+
+<img src="images/02_Setup/03_Connecting_Drone/09-windows-zip-system-type.jpg" />
+
+6. Back in the Zip package double-click on either the: <strong>CP210xVCPInstaller_x64</strong> or <strong>CP210xVCPInstaller_x86</strong> to begin installing the driver.
+
+<img src="images/02_Setup/03_Connecting_Drone/10-download-driver-windows-app.jpg" />
+
+7. The driver install window should load. Click the <strong>Next</strong> button to continue. Continue through the driver install.
+
+8. After installation go back to number 5 on the <a href="/drjonesy/CoDrone-Interactive-Block-Coding-Book/wiki/Connecting-the-Drone">Connecting the Drone</a> page and try again.
+
+<h3>Apple/Mac OSX Users</h3>
 
 [Windows](#windows)   |    [Apple/Mac OSX](#mac)
 
