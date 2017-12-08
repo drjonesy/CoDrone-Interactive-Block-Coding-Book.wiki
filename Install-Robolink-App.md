@@ -41,8 +41,7 @@
 	<img src="images/01_Tools/01_Devices/icon-windows-10.jpg" /></a><br>
 <a href="http://robolink.com/snap4robolink/snap4robolink.crx">
 	<img src="images/01_Tools/01_Devices/icon-mac.jpg" /></a>
-<a href="http://robolink.com/snap4robolink/snap4robolink.crx">
-	<img src="images/01_Tools/01_Devices/icon-linux-NO.jpg" /></a>
+<img src="images/01_Tools/01_Devices/icon-linux-NO.jpg" />
 
 2. When you attempt to download the file you might get a warning. Don't worry. It's just saying it doesn't recognize the file type. The warning will look like the image below.<br> Click the: <strong>Continue</strong> button.
 
@@ -50,9 +49,7 @@
 
 3. Locate the file you just downloaded <strong>snap4robolink.crx</strong>. It will likely be in your downloads folder (directory).
 
-4. Now make sure you can see both your <strong>chrome browser</strong> and the <strong>snap4robolink.crx</strong> file. See the picture below for an example:
-
-<img src="images/02_Setup/02_Install_Robolink_App/06-show-chrome-and-downloads.jpg" />
+4. Now make sure you can see both your <strong>chrome browser</strong> and the <strong>snap4robolink.crx</strong> file.
 
 5. Open a New Tab in the Chrome Browser and in the URL type: chrome://extenstions
 
@@ -60,7 +57,11 @@
 
 6. Drag the <strong>snap4robolink.crx</strong> file into the chrome browser extenstions window.
 
+<h4>Mac</h4>
 <img src="images/02_Setup/02_Install_Robolink_App/08-drag-crx-to-extensions-v2.jpg" />
+
+<h4>Windows</h4>
+<img src="images/02_Setup/02_Install_Robolink_App/12-windows-install.jpg" />
 
 7. As your drag the file over. You will see notice that says: <strong>Drop to install</strong>. Go ahead and drop the file in the extenstions.
 
