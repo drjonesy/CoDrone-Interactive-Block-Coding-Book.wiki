@@ -109,5 +109,8 @@
 
 <h1 id="pallet">Pallet</h1>
 
-<img src="images/03_Lesson_01/pallet.png" />
+[Top Box](#topbox)    |    [Pallet](#pallet)    |    [Scripting Area](#scriptArea)    |    [Stage](#stage)    |    [Sprite Corral](#corral)
+
+
+<img src="images/03_Lesson_01/12-pallet.png" />
 
