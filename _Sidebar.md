@@ -19,5 +19,6 @@
 
 
 # Lessons
+[Lesson 1](/drjonesy/CoDrone-Interactive-Block-Coding-Book/wiki/Lesson-01-Using-the-Snap-App)
 # Drone Repair
 # Additional Resources
