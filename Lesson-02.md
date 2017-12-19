@@ -22,3 +22,17 @@
 5. Drag the <strong>flight event</strong> block onto the stage and snap it under the <strong>when flag clicked</strong> block.
 
 <img src="images/04_Lesson_02/06-drag-flight-event-block.png" />
+
+6. Now on the stage click on the drop-down arrow for the <strong>flight event</strong> block and select the words <strong>TAKE_OFF</strong>
+
+<img src="images/04_Lesson_02/07-select-take-off.png" />
+
+7. Your blocks should now look like this...
+
+<img src="images/04_Lesson_02/08-flight-event-take-off.png" />
+
+8. Next drag and snap the <strong>send command</strong> block under the <strong>flight event</strong> block. 
+
+<img src="images/04_Lesson_02/09-block-send-command.png" />
+
+<blockquote>At this point you may test the code if you like. But you must be connected to your drone. Otherwise continue with the lesson.</blockquote>
