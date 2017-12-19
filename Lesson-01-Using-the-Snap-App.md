@@ -107,6 +107,7 @@
 <img src="images/03_Lesson_01/11-stop-code-and-reset.png" />
 
 
+<h1 id="pallet">Pallet</h1>
 
-
+<img src="images/03_Lesson_01/pallet.png" />
 
