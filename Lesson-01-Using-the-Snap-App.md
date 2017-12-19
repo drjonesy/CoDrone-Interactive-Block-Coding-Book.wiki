@@ -122,5 +122,5 @@
 
 2. The blocks displayed below the block libraries are from the selected block-library. In this example the <strong>Codrone Block Library</strong> is selected/active.
 
-<img src="images/03_Lesson_01/14-panel-active-library.png" />x
+<img src="images/03_Lesson_01/15-panel-active-library.png" />x
 
