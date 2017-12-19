@@ -11,6 +11,4 @@
 
 2. Use your mouse to click and drag the <strong>when flag clicked</strong> block onto the stage.
 
-<img src="images/04_Lesson_02/03-when-clicked-block.png" />
-
-<h4></h4>
+<img src="images/04_Lesson_02/04-drag-when-clicked-block.png" />
