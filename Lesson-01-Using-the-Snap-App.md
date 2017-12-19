@@ -82,9 +82,9 @@
 
 * Your blocks on the right-side in the pallet will now be bigger.
 
-5. The text next to the Settings Menu might say <u>untitled</u>. For now can ignore this.
-
 <img src="images/03_Lesson_01/13-change-block-size.png" /> 
+
+5. The text next to the Settings Menu might say <strong>untitled</strong>. For now can ignore this.
 
 6. The <strong>Expand/Collapse stage</strong> button. All this does is expand and shrink the stage where the tiny arrow and sprites live.
 
