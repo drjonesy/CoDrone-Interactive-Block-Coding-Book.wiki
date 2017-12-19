@@ -116,11 +116,11 @@
 
 <img src="images/03_Lesson_01/12-pallet.png" />
 
-1. The first part of the <strong>Pallet</strong> contains the <strong>Block Libraries</strong>. The two we will will begin with are the <u>Codrone Block Library</u> and <u>Control Block Library</u>. As we progress in the lessons we will use other libraries like the operatos and variables.
+1. The first part of the <strong>Pallet</strong> contains the <strong>Block Libraries</strong>. The two we will will begin with are the <u>Codrone Block Library</u> and <u>Control Block Library</u>. As we progress in the lessons we will use other libraries like the operators and variables.
 
 <img src="images/03_Lesson_01/14-panel-block-libraries.png" />
 
 2. The blocks displayed below the block libraries are from the selected block-library. In this example the <strong>Codrone Block Library</strong> is selected/active.
 
-<img src="images/03_Lesson_01/14-panel-active-library.png" />
+<img src="images/03_Lesson_01/14-panel-active-library.png" />x
 
