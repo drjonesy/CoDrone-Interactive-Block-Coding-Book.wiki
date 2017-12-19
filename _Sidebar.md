@@ -19,8 +19,8 @@
 
 
 # Lessons
-[Lesson 1](/drjonesy/CoDrone-Interactive-Block-Coding-Book/wiki/Lesson-01-Using-the-Snap-App)
+[Lesson 1](/drjonesy/CoDrone-Interactive-Block-Coding-Book/wiki/Lesson-01)
 
-[Lesson 2](/drjonesy/CoDrone-Interactive-Block-Coding-Book/wiki/Lesson-02-What-is-Throttle)
+[Lesson 2](/drjonesy/CoDrone-Interactive-Block-Coding-Book/wiki/Lesson-02)
 # Drone Repair
 # Additional Resources

@@ -1,3 +1,5 @@
+<h1>Using the Snap Application</h1>
+
 <p>OK! Let's take a look at this application so we know how to use it and don't get too confused. This might be a bit boring but it is important. You can skip over this if you want.</p>
 
 
