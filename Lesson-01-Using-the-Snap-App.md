@@ -88,7 +88,7 @@
 
 6. The <strong>Expand/Collapse stage</strong> button. All this does is expand and shrink the stage where the tiny arrow and sprites live.
 
-<img src="images/03_Lesson_01/07-expand-collapse.png" /> 
+<img src="images/03_Lesson_01/07-expand-collapse-stage.png" /> 
 
 7. <strong>Stage full screen</strong>: We won't be using this. But go ahead and click on it to see the stage go full-screen and then try and figure out how to close it. Have fun!
 
