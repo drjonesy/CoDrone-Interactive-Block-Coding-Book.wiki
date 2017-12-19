@@ -12,3 +12,13 @@
 2. Use your mouse to click and drag the <strong>when flag clicked</strong> block onto the stage.
 
 <img src="images/04_Lesson_02/04-drag-when-clicked-block.png" />
+
+3. Next click the <strong>Codrone Library</strong>.
+
+4. In the <strong>Codrone Library</strong> find the <strong>flight event</strong> block.
+
+<img src="images/04_Lesson_02/05-block-flight-event.png" />
+
+5. Drag the <strong>flight event</strong> block onto the stage and snap it under the <strong>when flag clicked</strong> block.
+
+<img src="images/04_Lesson_02/06-drag-flight-event-block.png" />
