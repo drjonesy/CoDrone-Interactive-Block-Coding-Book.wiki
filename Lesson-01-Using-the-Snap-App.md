@@ -122,5 +122,14 @@
 
 2. The blocks displayed below the block libraries are from the selected block-library. In this example the <strong>Codrone Block Library</strong> is selected/active.
 
-<img src="images/03_Lesson_01/15-panel-active-library.png" />x
+<img src="images/03_Lesson_01/15-panel-active-library.png" />
 
+
+<h1 id="scriptArea">Script Area</h1>
+
+[Top Box](#topbox)    |    [Pallet](#pallet)    |    [Scripting Area](#scriptArea)    |    [Stage](#stage)    |    [Sprite Corral](#corral)
+
+
+<p>To the right of the Panel in the middle is the <strong>Script Area</strong>.</p>
+
+<img src="images/03_Lesson_01/16-script-area.png" />
