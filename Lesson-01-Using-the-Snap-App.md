@@ -133,3 +133,23 @@
 <p>To the right of the Panel in the middle is the <strong>Script Area</strong>.</p>
 
 <img src="images/03_Lesson_01/16-script-area.png" />
+
+<p>We won't modify or change anything here. Notice the three tabs <strong>Scripts, Costumes, Sounds</strong>. We will only be using the Scripts tab. Here in the scripts tab is were we will add our code blocks.</p>
+
+<h1 id="stage">Stage</h1>
+
+[Top Box](#topbox)    |    [Pallet](#pallet)    |    [Scripting Area](#scriptArea)    |    [Stage](#stage)    |    [Sprite Corral](#corral)
+
+
+<p>To the right and up of the <u>Scripting Area</u> is the <strong>Stage</strong>. Since we are coding a physical drone we don't need to worry about this. If you were coding a visual image like the arrow (turtle as it's called in snap) then you would be using the stage.</p>
+
+<img src="images/03_Lesson_01/17-stage.png" />
+
+<h1 id="corral">Sprite Corral</h1>
+
+[Top Box](#topbox)    |    [Pallet](#pallet)    |    [Scripting Area](#scriptArea)    |    [Stage](#stage)    |    [Sprite Corral](#corral)
+
+
+<p>Below the Stage is the <strong>Sprite Corral</strong>. Just like the Stage we wont be using this area since we are coding a real drone.</p>
+
+<img src="images/03_Lesson_01/18-sprite-corral.png" />
