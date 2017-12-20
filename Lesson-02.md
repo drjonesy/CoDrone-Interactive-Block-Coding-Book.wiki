@@ -51,7 +51,7 @@
 <p>We need to make sure the drone is paired.</p>
 <p>Make sure your BLE board is connected to your computer and a charged battery is plugged into your CoDrone.</p>
 
-11. In the <u>Codrone Library</u> click on the block: <strong>Pair with a CoDrone</strong>. This will popup the drone pairing window. Select your drone and click the button <strong>Pair</strong>.
+11. In the <u>Codrone Library</u> click on the block: <strong>Pair with a CoDrone</strong>. This will popup the drone pairing window. Select your drone and click the <strong>Pair</strong> button.
 
 <img src="images/04_Lesson_02/12-block-pair-with-a-codrone.png" />
 
