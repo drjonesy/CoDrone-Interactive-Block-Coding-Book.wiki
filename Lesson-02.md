@@ -55,6 +55,8 @@
 
 <img src="images/04_Lesson_02/12-block-pair-with-a-codrone.png" />
 
+<img src="images/04_Lesson_02/13-pair-drone-window.png" />
+
 12. Lesson Complete. Let's test it out. Put your drone on the ground or open area and press the space bar on your keyboard. It should take off. To land the drone click the number 0 (zero) on your keyboard.
 
 <img src="images/04_Lesson_02/14-completed-code.png" />
