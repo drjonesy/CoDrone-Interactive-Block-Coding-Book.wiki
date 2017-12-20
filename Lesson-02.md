@@ -35,4 +35,4 @@
 
 <img src="images/04_Lesson_02/09-block-send-command.png" />
 
-<blockquote>At this point you may test the code if you like. But you must be connected to your drone. Otherwise continue with the lesson.</blockquote>
+<blockquote>At this point you may test the code if you like. But you must be connected to your drone. Click the <strong>Pair with a CoDrone block</strong> and pair the drone. Click the green starter flag in the top-right of the application. Otherwise continue with the lesson.</blockquote>
