@@ -67,7 +67,7 @@
 [Lesson 2](#lesson)    |    [Challenge 1](#c1) 
 
 
-<img src="images/00_reused/block-challenge-1.png" />
+<img src="images/00_reused/block-c1.png" />
 
 <p>In this challenge we will make the drone turn 180° (degrees).</p>
 
