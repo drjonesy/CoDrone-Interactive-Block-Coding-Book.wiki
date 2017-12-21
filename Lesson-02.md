@@ -60,3 +60,33 @@
 12. Lesson Complete. Let's test it out. Put your drone on the ground or open area and press the space bar on your keyboard. It should take off. To land the drone click the number 0 (zero) on your keyboard.
 
 <img src="images/04_Lesson_02/14-completed-code.png" />
+
+
+<h1 id="c1">Challenge 1: Rotate 180° (degrees)</h1>
+
+<img src="images/00_reused/block-challenge-1.png" />
+
+<p>In this challenge we will make the drone turn 180° (degrees).</p>
+
+1. You can either use the code from Lesson 2 or create a new project.
+
+2. Just like Lesson 2, create both the <strong>TAKE_OFF</strong> and <strong>LANDING</strong> blocks like this example.
+
+<img src="images/04_Lesson_02/14-completed-code.png" />
+
+3. Now just like the <strong>TAKE_OFF</strong> and <strong>LANDING</strong> blocks of code. Create a new set of blocks with the <strong>flight event</strong> set to <strong>ROTATE_180</strong>.
+
+4. Now let's assign the keys for each command. In many video game for the computer the games can be controlled with keys: W, A, D, S.
+
+5. Let's imagine we've made a drone game. Let's assign <strong>TAKE_OFF</strong> to the key <strong>W</strong>. 
+
+6. Assign the <strong>LANDING</strong> key to <strong>S</strong>.
+
+7. Assign the <strong>ROTATE_180</strong> key to <strong>D</strong>.
+
+8. Pair the drone. And test your code. You should be able to take off, rotate 180° (degrees), and land.
+
+<h3>-- Pause and Think --</h3>
+<p>Did you know you just coded a drone? Oh and did you know you just learned to code if you didn't already know how too? Congradulations! Go tell someone that you wrote your first program that controls a drone. I bet they'll be impressed.</p>
+
+

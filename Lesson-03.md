@@ -3,6 +3,12 @@
 [Lesson 2](#lesson)    |    [Challenge 1](#c1)    |    [Challenge 2](#c2)    |    [Challenge 3](#c3)
 
 
+<p>Before we begin our lesson let's learn how to save, rename, and open a past project.</p>
+
+
+
+
+
 <p>Take a look at the picture below. It shows arrows going up and arrows going down from the drone.</p>
 
 <img src="" />
