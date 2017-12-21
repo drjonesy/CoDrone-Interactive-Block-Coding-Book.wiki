@@ -1,6 +1,6 @@
 <h1 id="lesson">Taking Off and Landing</h1>
 
-[Lesson 2](#lesson)    |    [Challenge 1](#c1)    |    [Challenge 2](#c2)    |    [Challenge 3](#c3)
+[Lesson 2](#lesson)    |    [Challenge 1](#c1) 
 
 
 <p>We will be introducing you to three new blocks and we will be working with two libraries.</p>
@@ -65,6 +65,9 @@
 <h1 id="c1">Challenge 1: Rotate 180° (degrees)</h1>
 
 <img src="images/00_reused/block-challenge-1.png" />
+
+
+[Lesson 2](#lesson)    |    [Challenge 1](#c1) 
 
 <p>In this challenge we will make the drone turn 180° (degrees).</p>
 
