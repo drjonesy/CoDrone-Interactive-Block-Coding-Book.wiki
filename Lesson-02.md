@@ -64,10 +64,10 @@
 
 <h1 id="c1">Challenge 1: Rotate 180° (degrees)</h1>
 
-<img src="images/00_reused/block-challenge-1.png" />
-
-
 [Lesson 2](#lesson)    |    [Challenge 1](#c1) 
+
+
+<img src="images/00_reused/block-challenge-1.png" />
 
 <p>In this challenge we will make the drone turn 180° (degrees).</p>
 
