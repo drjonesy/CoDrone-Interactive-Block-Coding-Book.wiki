@@ -89,7 +89,8 @@
 
 8. Pair the drone. And test your code. You should be able to take off, rotate 180° (degrees), and land.
 
-<h3>-- Pause and Think --</h3>
+<img src="images/00_reused/block-pause-think.png" />
+
 <p>Did you know you just coded a drone? Oh and did you know you just learned to code if you didn't already know how too? Congradulations! Go tell someone that you wrote your first program that controls a drone. I bet they'll be impressed.</p>
 
 
