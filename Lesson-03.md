@@ -97,7 +97,7 @@
 2. Make a copy of one of the **when [ ] key pressed** group of blocks.
 3. Change the key to the number **0** (zero).
 4. Change the **flight event** to **STOP**
-5. Save your project.
+5. Save your project as: **Kill Switch - Option**
 
 <p>Your completed code should look similar to the image below...</p>
 
@@ -108,7 +108,7 @@
 
 
 
-<h1 id="c2">Challenge 2: Copy and Delete Blocks (Shortcuts)</h1>
+<h1 id="c2">Challenge 2: Copy Blocks (Shortcut)</h1>
 
 [Lesson 3](#lesson)    |    [Challenge 1](#c1)    |    [Challenge 2](#c2)    |    [Challenge 3](#c3)
 
@@ -119,4 +119,41 @@
 <p>In this challenge/lesson you learn a few new shortcuts that will speed up your development</p>
 
 1. Open the: **Lesson 3 - Throttle Speed** project.
-2.  
+2. Find the set of blocks for **TAKE_OFF**
+
+<img src="images/05_Lesson_03/09-blocks-take-off.png" />
+
+3. Right-click or control-click (mac) on the **when [ space ] key pressed** block
+4. A popup will appear. Click the **duplicate** link.
+5. This will make a copy of the block and all blocks attached under it.
+
+<img src="images/05_Lesson_03/10-copy-blocks.png" />
+
+6. This shorcut will help speed up your development when creating similar code blocks.
+
+
+<h1 id="c3">Challenge 3: Deleting Blocks</h1>
+
+[Lesson 3](#lesson)    |    [Challenge 1](#c1)    |    [Challenge 2](#c2)    |    [Challenge 3](#c3)
+
+<img src="images/00_reused/block-c3.png" />
+
+1. Open the: **Lesson 3 - Throttle Speed** project.
+2. Just like copying blocks we can use the same popup to delete blocks.
+
+<blockquote>remember if there any blocks attached below the selected block they will be included in your choice</blockquote>
+
+<h3>(Option 1)</h3>
+
+3. Right-click on a block. Mac/Apple users might have to hold down the control key and click.
+4. When you see the popup select: **delete**. 
+5. Your blocks will delete.
+
+<img src="images/05_Lesson_03/11-delete-blocks-right-click.png" />
+
+<h3>(Option 2)</h3>
+
+3. Using your mouse. Click and hold down the left-mouse button.
+4. Drag the block(s) you've selected in the left-box to delete.
+
+<img src="images/05_Lesson_03/12-delete-blocks-drag.png" />
