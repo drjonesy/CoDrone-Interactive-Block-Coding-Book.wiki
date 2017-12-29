@@ -114,7 +114,7 @@
 
 1. In this lesson you are going to imagine that you are dropping off and picking up packages for 2 locations. Using the graphic instructions below, make the drone fly from location A to location B. When you see the "Helipad / **( H )**" land the drone and count to 20. The fly back to location A.
 
-<img src="images/06_Lesson_04/07-challenge-3.png" />
+<img src="images/06_Lesson_04/07-challenge-3-v2.png" />
 
 <h3></h3>
 <img src="images/00_reused/block-pause-think.png" />
