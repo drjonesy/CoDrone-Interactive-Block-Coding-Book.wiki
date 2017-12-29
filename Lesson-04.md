@@ -104,7 +104,7 @@
 
 <p>What did you think of this challenge? Was it fun? Did you ever imagine you could make a flappy-bird game using a real drone?</p>
 
-<h1 id="c3">Challenge 2: Package Drop-off</h1>
+<h1 id="c3">Challenge 3: Package Drop-off</h1>
 
 [Lesson 4](#lesson)    |    [Challenge 1](#c1)    |    [Challenge 2](#c2)    |    [Challenge 3](#c3)
 
