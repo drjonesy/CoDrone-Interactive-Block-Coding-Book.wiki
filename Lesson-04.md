@@ -85,3 +85,38 @@
 <p>Did you get it? If not ask someone around you. If there is no one around then we will help a little more. You only need 4 blocks total for this action. Take a look at the blocks below. Can you guess what the values should be for throttle and pitch?If you are in a class or group talk about what you learned. Are you beginning to understand how a drone works?</p>
 
 <img src="images/06_Lesson_04/06-challenge-1.png" width="300"/>
+
+<h1 id="c2">Challenge 2: Flappy Drone</h1>
+
+[Lesson 4](#lesson)    |    [Challenge 1](#c1)    |    [Challenge 2](#c2)    |    [Challenge 3](#c3)
+
+<img src="images/00_reused/block-c2.png" />
+
+<p>Currently we have the ability to fly up and down, forward and backward, and now we can stop/pause our drone in place.</p>
+
+1. In this challenge we are going to create a "Flappy Bird-like" game with our drone. We've programmed in the basic skills of a side-scrolling game.
+
+2. Using the image below command the drone as the arrows tell you... 
+
+<img src="images/06_Lesson_04/07-challenge-2.png" />
+<h3></h3>
+<img src="images/00_reused/block-pause-think.png" />
+
+<p>What did you think of this challenge? Was it fun? Did you ever imagine you could make a flappy-bird game using a real drone?</p>
+
+<h1 id="c3">Challenge 2: Package Drop-off</h1>
+
+[Lesson 4](#lesson)    |    [Challenge 1](#c1)    |    [Challenge 2](#c2)    |    [Challenge 3](#c3)
+
+<img src="images/00_reused/block-c3.png" />
+
+<p>Did you know that Amazon.com is starting to drop off packages using drones?</p>
+
+1. In this lesson you are going to imagine that you are dropping off and picking up packages for 2 locations. Using the graphic instructions below, make the drone fly from location A to location B. When you see the "Helipad / **( H )**" land the drone and count to 20. The fly back to location A.
+
+<img src="images/06_Lesson_04/07-challenge-3.png" />
+
+<h3></h3>
+<img src="images/00_reused/block-pause-think.png" />
+
+<p>How was this challenge different from challenge #2? Even though the CoDrone can't pick up packages we can imagine it. In later challenges we will do similar tasks that apply to new professional jobs currently in the world. Keep at this and maybe someday you will be coding drones that can pick up vehicles!</p>
