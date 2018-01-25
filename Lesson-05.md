@@ -16,8 +16,26 @@
 2. Open: **Lesson 4 - Wait then Pitch**
 3. Now in the <u>File Menu</u> select **Save As** and rename this project to **Lesson 5 - Roll Around**
 4. Create a block that pauses the drone in it's current position and set the key to letter **"p"** for <u>pause</u>. Use [Lesson 4 Challenge 1](../wiki/Lesson-04) if you need help.
-5. Your block setup should look like the following...
+5. Your current blocks should look like the following...
 
 <img src="images/07_Lesson_05/01-starting-blocks.png">
 
-6. 
+6. Make sure you are in the <u>Control Library</u>
+
+<img src="images/00_reused/library-control.png" />
+
+7. Drag onto the stage a **when [ ] key pressed** block.
+8. Set the key to the letter **[ h ]**
+9. Now switch over the <u>Codrone Library</u>
+
+<img src="images/00_reused/library-codrone.png" />
+
+10. Drag and snap a **roll [ ]** block under the **when [ h ] key pressed** block.
+11. Then drag and snap a **send Command** block under the **roll [ ]** block.
+12. Set the value of the **roll [ ]** block to **roll [ -30 ]**.
+
+<img src="images/00_reused/library-codrone.png" />
+
+13. Make a copy of this new set of blocks.
+14. In the new block **when [ h ] key pressed** change to **when [ k ] key pressed**
+15. In the new block **roll [ -30 ]** change to **roll [ 30 ]**
