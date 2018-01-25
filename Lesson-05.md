@@ -34,8 +34,10 @@
 11. Then drag and snap a **send Command** block under the **roll [ ]** block.
 12. Set the value of the **roll [ ]** block to **roll [ -30 ]**.
 
-<img src="images/00_reused/library-codrone.png" />
+<img src="images/07_Lesson_05/02-roll-left-30.png" />
 
 13. Make a copy of this new set of blocks.
 14. In the new block **when [ h ] key pressed** change to **when [ k ] key pressed**
-15. In the new block **roll [ -30 ]** change to **roll [ 30 ]**
+15. In the new block **roll [ -30 ]** change to **roll [ 30 ]**.
+
+<img src="images/07_Lesson_05/02-roll-right-30.png" />
