@@ -60,6 +60,8 @@
 
 <p>Your challenge is mimic the image below...follow the steps below for assistance.</p>
 
+<img src="images/07_Lesson_05/05-challenge-1.png" />
+
 * Take off
 * Fly Forward
 * Pause
@@ -70,5 +72,3 @@
 * Fly Left
 * Pause
 * Land
-
-<img src="images/07_Lesson_05/05-challenge-1.png" />
