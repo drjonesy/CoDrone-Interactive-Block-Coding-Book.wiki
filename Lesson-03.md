@@ -101,7 +101,7 @@
 
 <p>Your completed code should look similar to the image below...</p>
 
-<img src="images/05_Lesson_03/08-challenge-1.png" />
+<img src="images/05_Lesson_03/08-challenge-1-v2.png" />
 
 6. Test your code blocks out. Try pressing the **0** key while the drone is flying up, down, and landing.
 
