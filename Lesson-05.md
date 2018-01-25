@@ -41,3 +41,7 @@
 15. In the new block **roll [ -30 ]** change to **roll [ 30 ]**.
 
 <img src="images/07_Lesson_05/03-roll-right-30.png" />
+
+16. The completed blocks should similar to the picture below...
+
+<img src="images/07_Lesson_05/04-completed.png" />
