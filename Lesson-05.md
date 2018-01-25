@@ -42,6 +42,8 @@
 
 <img src="images/07_Lesson_05/03-roll-right-30.png" />
 
-16. The completed blocks should similar to the picture below...
+16. We need to modify one last block. Unders the **thottle [ 0 ]** block add a **roll[ 0 ]**
+17. You need this so the drone will stop rolling when you press the letter **"p"** 
+18. The completed blocks should similar to the picture below...
 
-<img src="images/07_Lesson_05/04-completed.png" />
+<img src="images/07_Lesson_05/04-completed-v2.png" />
