@@ -8,7 +8,7 @@
 
 <p>Take a look at the example below to visually understand <strong>Roll</strong>.</p>
 
-<img src="images/00_reused/drone-role.png" />
+<img src="images/00_reused/drone-roll.png" />
 
 <h3>Let's begin the lesson</h3>
 
