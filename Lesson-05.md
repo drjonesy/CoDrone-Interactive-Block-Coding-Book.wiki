@@ -54,4 +54,8 @@
 
 <img src="images/00_reused/block-c1.png" />
 
-<p></p>
+<p>For this challenge you will use <strong>Throttle, Pitch, and Roll</strong> to fly in a square pattern.</p>
+
+<blockquote><em>Note #1: Since we haven't learned how to turn the face of the drone left or right yet. You will need to Roll LEFT and RIGHT and Pitch Forward and Backward!</em></blockquote>
+
+<img src="images/07_Lesson_05/05-challenge-1.png" />
