@@ -75,4 +75,4 @@
 
 <img src="images/00_reused/block-pause-think.png" />
 
-<p>So what did you thinks about this challenge? Did you think is was easy or hard. It should have been easy because we told you steps to fly. It's important to know when to use the pause block and when not too! Do you feel like you're beginning to understand how a drone flys in the air?</p>
+<p>So what did you thinks about this challenge? Did you think is was easy or hard? It should have been easy because we told you steps to fly. It's important to know when to use the pause block and when not too! Do you feel like you're beginning to understand how a drone flys in the air?</p>
