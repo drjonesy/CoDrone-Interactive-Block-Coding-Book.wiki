@@ -18,7 +18,7 @@
 3. Next in the <u>File Menu</u> select **Save As** and rename this project to **Lesson 4 - Wait then Pitch**
 4. Now create the following blocks and assign the keys to your keyboard.
 
-<img src="images/06_Lesson_04/01-starting-blocks.png" />
+<img src="images/06_Lesson_04/01-starting-blocks-v2.png" />
 
 5. Make sure you are in the <u>Control Library</u>
 
@@ -46,7 +46,7 @@
 14. Then change the value of **pitch** to **-30**
 15. Make sure you save the project. See the completed code blocks below... 
 
-<img src="images/06_Lesson_04/04-pitch-complete.png" />
+<img src="images/06_Lesson_04/04-pitch-complete-v2.png" />
 
 <p>The picture below shows what keys we are using on the keyboard for our controller.</p>
 
