@@ -59,6 +59,7 @@
 <blockquote><em>Note #1: Since we haven't learned how to turn the face of the drone left or right yet. You will need to Roll LEFT and RIGHT and Pitch Forward and Backward!</em></blockquote>
 
 <p>Your challenge is mimic the image below...follow the steps below for assistance.</p>
+
 * Take off
 * Fly Forward
 * Pause
