@@ -15,4 +15,4 @@
 1. We are going to learn about a new block in this lesson called **roll[ ]**.
 2. Open: **Lesson 4 - Wait then Pitch**
 3. Now in the <u>File Menu</u> select **Save As** and rename this project to **Lesson 5 - Roll Around**
-4. Create a block that pauses the drone in it's current position. Use [Lesson 4 Challenge 1](../../../Lesson-04) if you need help.
+4. Create a block that pauses the drone in it's current position. Use [Lesson 4 Challenge 1](../wiki/Lesson-04) if you need help.
