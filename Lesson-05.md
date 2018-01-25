@@ -40,4 +40,4 @@
 14. In the new block **when [ h ] key pressed** change to **when [ k ] key pressed**
 15. In the new block **roll [ -30 ]** change to **roll [ 30 ]**.
 
-<img src="images/07_Lesson_05/02-roll-right-30.png" />
+<img src="images/07_Lesson_05/03-roll-right-30.png" />
