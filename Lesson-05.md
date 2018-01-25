@@ -47,3 +47,11 @@
 18. The completed blocks should similar to the picture below...
 
 <img src="images/07_Lesson_05/04-completed-v3.png" />
+
+<h1 id="c1">Challenge 1: Dodging Objects</h1>
+
+[Lesson 5](#lesson)    |    [Challenge 1](#c1)    |    [Challenge 2](#c2)    |    [Challenge 3](#c3)
+
+<img src="images/00_reused/block-c1.png" />
+
+<p></p>
