@@ -18,7 +18,7 @@
 4. Create a block that pauses the drone in it's current position and set the key to letter **"p"** for <u>pause</u>. Use [Lesson 4 Challenge 1](../wiki/Lesson-04) if you need help.
 5. Your current blocks should look like the following...
 
-<img src="images/07_Lesson_05/01-starting-blocks-v2.png">
+<img src="images/07_Lesson_05/01-starting-blocks-v3.png">
 
 6. Make sure you are in the <u>Control Library</u>
 
@@ -46,4 +46,4 @@
 17. You need this so the drone will stop rolling when you press the letter **"p"** 
 18. The completed blocks should similar to the picture below...
 
-<img src="images/07_Lesson_05/04-completed-v2.png" />
+<img src="images/07_Lesson_05/04-completed-v3.png" />
