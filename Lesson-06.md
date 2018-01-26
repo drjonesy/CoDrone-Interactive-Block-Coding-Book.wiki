@@ -64,7 +64,4 @@
 <img src="images/00_reused/block-pause-think.png" />
 
 <p>Are your flying skills improving? Did you complete the challenge? Are you with other people in a group? If you are in a group then try to assign a leader and have 2 or more drones following each other as you fly the path. That should tell you skilled you are as a drone pilot.</p>
-
-<h1 id="c3">Challenge 3: Fly with Game Controller (Optional)</h1>
-
-[Lesson 4](#lesson)    |    [Challenge 1](#c1)    |    [Challenge 2](#c2)    
+   
