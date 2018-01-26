@@ -4,7 +4,7 @@
 
 <p>For Lesson 6 we will be learning about <strong>Yaw</strong>.</p>
 <h3>So what is Yaw?</h3>
-<p>Yaw is a odd word, we know! We won't go into detail why it's called yaw instead, yaw is basically turning to either the left or the right. If you were in a car and wanted to turn left or right, we could say you want to Yaw Left or Yaw Right. Yaw lets you change the direction the drone is facing.</p>
+<p>Yaw is a odd word, we know! We won't go into detail why it's called yaw, instead yaw is basically turning to either the left or the right. If you were in a car and wanted to turn left or right, we could say you want to Yaw Left or Yaw Right. Yaw lets you change the direction the drone is facing.</p>
 
 <p>Take a look at the example below to visually understand <strong>Yaw</strong>.</p>
 
@@ -37,7 +37,7 @@
 14. At this point you've finished programming your own controller using the keyboard. Congraducations!!!
 15. Take advantage of your new controller and experience the joys of flight.
 
-<h1 id="c1">Challenge 1: Be a Square</h1>
+<h1 id="c1">Challenge 1: 8-Pattern</h1>
 
 [Lesson 5](#lesson)    |    [Challenge 1](#c1)    |    [Challenge 2](#c2)    |    [Challenge 3](#c3)
 
@@ -47,7 +47,7 @@
 
 <p>...</p>
 
-<h1 id="c2">Challenge 2: The Maze</h1>
+<h1 id="c2">Challenge 2: Fly in a Circle</h1>
 
 [Lesson 4](#lesson)    |    [Challenge 1](#c1)    |    [Challenge 2](#c2)    |    [Challenge 3](#c3)
 
