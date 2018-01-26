@@ -37,25 +37,33 @@
 14. At this point you've finished programming your own controller using the keyboard. Congraducations!!!
 15. Take advantage of your new controller and experience the joys of flight.
 
-<h1 id="c1">Challenge 1: 8-Pattern</h1>
+<h1 id="c1">Challenge 1: Fly in a Circle</h1>
 
 [Lesson 5](#lesson)    |    [Challenge 1](#c1)    |    [Challenge 2](#c2)    |    [Challenge 3](#c3)
 
 <img src="images/00_reused/block-c1.png" />
 
+<p>Now that you have full controll of all the directions your drone can fly. Your challenge is to fly in a perfect circle while the front of your drone is always looking forward just like a car on a track.</p>
+
+<img src="images/08_Lesson_06/04-challenge-1.png" />
+
 <img src="images/00_reused/block-pause-think.png" />
 
-<p>...</p>
+<p>Did you fly in a perfect circle or was it slightly off? Don't worry if you didn't get it perfect. That just means you need to practice/play around with flying a bit more.</p>
 
-<h1 id="c2">Challenge 2: Fly in a Circle</h1>
+<h1 id="c2">Challenge 2: Infinity Pattern</h1>
 
 [Lesson 4](#lesson)    |    [Challenge 1](#c1)    |    [Challenge 2](#c2)    |    [Challenge 3](#c3)
 
 <img src="images/00_reused/block-c2.png" />
 
+<p>Similiar to challenge 1: flying in a circle, in this challenge your goal is to fly in the Infinity Patter without stoping to turn while the drone faces the direction it is flying. It is recommended that you put up two dividers like cones, tables, flags, or chairs. Good Luck!</p>
+
+<img src="images/08_Lesson_06/05-challenge-2.png" />
+
 <img src="images/00_reused/block-pause-think.png" />
 
-<p>...</p>
+<p>Are your flying skills improving? Did you complete the challenge? Are you with other people in a group? If you are in a group then try to assign a leader and have 2 or more drones following each other as you fly the path. That should tell you skilled you are as a drone pilot.</p>
 
 <h1 id="c3">Challenge 3: Fly with Game Controller (Optional)</h1>
 
@@ -64,6 +72,8 @@
 <img src="images/00_reused/block-c3.png" />
 
 <p>This challenge is (optional) because it requires you to have a game controller with either USB or Bluetooth that can connect to your computer.</p>
+
+<img src="images/08_Lesson_06/06-challenge-1-v1.jpg" />
 
 <p>Your challenge is to open Lesson 6, connect your game controller to your computer, and then open the setting for your game controller. If your game controller has a settings window, set the analog sticks to match your keyboard movement. This will be quite difficult and you may not be able to complete. It all depends on the controller you are using. We are using a wire XBOX 360 controller.</p>
 
