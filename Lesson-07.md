@@ -5,4 +5,4 @@
 <p>OK. So you've built a controller for the drone using a keyboard. Cool! Now we're going to begin autonomous development / flying without a controller.</p>
 <h3>Let's work Variables to understand them...</h3>
 
-
+1. In Snap create a New Project and Save it as **Lesson 7 - Variables**.
