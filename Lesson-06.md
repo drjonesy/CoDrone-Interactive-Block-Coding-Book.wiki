@@ -75,7 +75,7 @@
 
 <img src="images/08_Lesson_06/06-challenge-1-v1.jpg" />
 
-<p>Your challenge is to open Lesson 6, connect your game controller to your computer, and then open the setting for your game controller. If your game controller has a settings window, set the analog sticks to match your keyboard movement. This will be quite difficult and you may not be able to complete it. It all depends on the controller you are using. We are using a wire XBOX 360 controller.</p>
+<p>Your challenge is to open Lesson 6, connect your game controller to your computer, and then open the setting for your game controller. If your game controller has a settings window, set the analog sticks to match your keyboard movement. This will be quite difficult and you may not be able to complete it. It all depends on the controller you are using. We are using a wired XBOX 360 controller.</p>
 
 <img src="images/00_reused/block-pause-think.png" />
 
