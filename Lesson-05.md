@@ -48,7 +48,7 @@
 
 <img src="images/07_Lesson_05/04-completed-v3.png" />
 
-<h1 id="c1">Challenge 1: Dodging Objects</h1>
+<h1 id="c1">Challenge 1: Be a Square</h1>
 
 [Lesson 5](#lesson)    |    [Challenge 1](#c1)    |    [Challenge 2](#c2)    |    [Challenge 3](#c3)
 
@@ -76,3 +76,35 @@
 <img src="images/00_reused/block-pause-think.png" />
 
 <p>So what did you thinks about this challenge? Did you think is was easy or hard? It should have been easy because we told you steps to fly. It's important to know when to use the pause block and when not too! Do you feel like you're beginning to understand how a drone flys in the air?</p>
+
+<h1 id="c2">Challenge 2: The Maze</h1>
+
+[Lesson 4](#lesson)    |    [Challenge 1](#c1)    |    [Challenge 2](#c2)    |    [Challenge 3](#c3)
+
+<img src="images/00_reused/block-c2.png" />
+
+<p>Using boxes, chairs, stools, tables, and other items. Make path for your drone to fly through and then try to fly through it without touching anything. Make it as simple or complex as you like.</p>
+
+Below is an example using boxes.
+
+<img src="images/07_Lesson_05/06-challenge-2.png" />
+
+<blockquote><em>Note: Remember to use the pause ability to stop your drone from moving any direction!</em></blockquote>
+
+<img src="images/00_reused/block-pause-think.png" />
+
+<p>Were you able to make it around the obsticles the 1st time without touching anything and successfully landing? If not, it's OK. If you want a harder challenge then set up your obsticles and fly from one location to another, land, take off, turn around and fly back through to the start.</p>
+
+<h1 id="c3">Challenge 3: Can't Stop!</h1>
+
+[Lesson 4](#lesson)    |    [Challenge 1](#c1)    |    [Challenge 2](#c2)    |    [Challenge 3](#c3)
+
+<img src="images/00_reused/block-c3.png" />
+
+<p>For this challenge we will do the same as challenge 2 but this time you can't use the pause key. You must fly through and around all obsticles while constantly moving. Do you think you can do it?</p>
+
+<img src="images/07_Lesson_05/07-challenge-3.png" />
+
+<img src="images/00_reused/block-pause-think.png" />
+
+<p>Did you complete the task without pausing? Did you do it on the 1st or 2nd try? If so, you're awesome. If not, then keep on practicing your flying skills and create new obsticles. If you are in a group of two or more than see who can fly the course the fastest.</p>
