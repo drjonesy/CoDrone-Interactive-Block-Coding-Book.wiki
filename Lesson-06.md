@@ -28,7 +28,7 @@
 11. Set the duplicate <u>Yaw</u> **value to [ 50 ]**
 12. The completed blocks should look similiar to the image below...
 
-<img src="images/08_Lesson_06/02-completed-blocks.png" />
+<img src="images/08_Lesson_06/02-completed-blocks-v2.png" />
 
 13. Take a look at the keyboard keys/button we are now using...
 
