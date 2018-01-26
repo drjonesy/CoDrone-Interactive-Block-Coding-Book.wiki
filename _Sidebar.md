@@ -30,5 +30,7 @@
 [Lesson 5](/drjonesy/CoDrone-Interactive-Block-Coding-Book/wiki/Lesson-05)
 
 [Lesson 6](/drjonesy/CoDrone-Interactive-Block-Coding-Book/wiki/Lesson-06)
+
+[Lesson 7](/drjonesy/CoDrone-Interactive-Block-Coding-Book/wiki/Lesson-07)
 # Drone Repair
 # Additional Resources
