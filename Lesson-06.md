@@ -1,6 +1,6 @@
 <h1 id="lesson">What is Yaw?</h1>
 
-[Lesson 6](#lesson)    |    [Challenge 1](#c1)    |    [Challenge 2](#c2)    |    [Challenge 3](#c3)
+[Lesson 6](#lesson)    |    [Challenge 1](#c1)    |    [Challenge 2](#c2)    
 
 <p>For Lesson 6 we will be learning about <strong>Yaw</strong>.</p>
 <h3>So what is Yaw?</h3>
@@ -39,7 +39,7 @@
 
 <h1 id="c1">Challenge 1: Fly in a Circle</h1>
 
-[Lesson 5](#lesson)    |    [Challenge 1](#c1)    |    [Challenge 2](#c2)    |    [Challenge 3](#c3)
+[Lesson 5](#lesson)    |    [Challenge 1](#c1)    |    [Challenge 2](#c2)    
 
 <img src="images/00_reused/block-c1.png" />
 
@@ -53,7 +53,7 @@
 
 <h1 id="c2">Challenge 2: Infinity Pattern</h1>
 
-[Lesson 4](#lesson)    |    [Challenge 1](#c1)    |    [Challenge 2](#c2)    |    [Challenge 3](#c3)
+[Lesson 4](#lesson)    |    [Challenge 1](#c1)    |    [Challenge 2](#c2)    
 
 <img src="images/00_reused/block-c2.png" />
 
@@ -67,16 +67,4 @@
 
 <h1 id="c3">Challenge 3: Fly with Game Controller (Optional)</h1>
 
-[Lesson 4](#lesson)    |    [Challenge 1](#c1)    |    [Challenge 2](#c2)    |    [Challenge 3](#c3)
-
-<img src="images/00_reused/block-c3.png" />
-
-<p>This challenge is (optional) because it requires you to have a game controller with either USB or Bluetooth that can connect to your computer.</p>
-
-<img src="images/08_Lesson_06/06-challenge-1-v1.jpg" />
-
-<p>Your challenge is to open Lesson 6, connect your game controller to your computer, and then open the setting for your game controller. If your game controller has a settings window, set the analog sticks to match your keyboard movement. This will be quite difficult and you may not be able to complete it. It all depends on the controller you are using. We are using a wired XBOX 360 controller.</p>
-
-<img src="images/00_reused/block-pause-think.png" />
-
-<p>Were you able to get this working? Don't worry if you couldn't. This is a very advanced challenge that requires additional work to understand your computer and how both keys and device inputs respond. If you were able to get this working, be proud of yourself and go show everyone you know. While your telling everyone about your awesome skills why don't you show them how to do it so they can feel as cool as you do!</p>
+[Lesson 4](#lesson)    |    [Challenge 1](#c1)    |    [Challenge 2](#c2)    
