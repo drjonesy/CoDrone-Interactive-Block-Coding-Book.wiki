@@ -39,7 +39,7 @@
 
 <h1 id="c1">Challenge 1: Fly in a Circle</h1>
 
-[Lesson 5](#lesson)    |    [Challenge 1](#c1)    |    [Challenge 2](#c2)    
+[Lesson 6](#lesson)    |    [Challenge 1](#c1)    |    [Challenge 2](#c2)    
 
 <img src="images/00_reused/block-c1.png" />
 
@@ -53,7 +53,7 @@
 
 <h1 id="c2">Challenge 2: Infinity Pattern</h1>
 
-[Lesson 4](#lesson)    |    [Challenge 1](#c1)    |    [Challenge 2](#c2)    
+[Lesson 6](#lesson)    |    [Challenge 1](#c1)    |    [Challenge 2](#c2)    
 
 <img src="images/00_reused/block-c2.png" />
 
